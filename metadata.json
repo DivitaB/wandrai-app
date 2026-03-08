@@ -1,0 +1,7 @@
+{
+  "name": "Wandr",
+  "description": "AI-powered personalized travel exploration platform",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
